@@ -49,7 +49,7 @@ Employee_Performance_Analysis/
 │
 ├── presentation/
 │
-├── employee performance dashboard.pbix
+├── employee performance.pbix
 ├── employee.db
 ├── README.md
 ├── requirements.txt
@@ -134,7 +134,7 @@ Some important columns include:
 
 ## 👨‍💻 Author
 
-**Nilesh Suthar**
+**Nilesh Parmar**
 
 B.Tech – Computer Science & Engineering (Data Science)
 
