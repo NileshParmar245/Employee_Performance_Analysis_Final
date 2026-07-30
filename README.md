@@ -145,3 +145,7 @@ Sir Padampat Singhania University
 ## 📄 License
 
 This project is developed for educational and internship purposes under the DMV CoreTech Data Analyst & Data Scientist Internship Program.
+<<<<<<< HEAD
+=======
+Last updated by Nilesh Parmar
+>>>>>>> e9f01c0 (Update README)
